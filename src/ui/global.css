@@ -1,0 +1,47 @@
+:root {
+  color-scheme: light dark;
+  font-family: 'Trebuchet MS', sans-serif;
+}
+
+body {
+  max-width: 40rem;
+  margin: auto;
+  padding: 1rem;
+}
+
+form,
+li,
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+input,
+select,
+button {
+  font: inherit;
+  padding: 0.5rem;
+}
+
+input {
+  flex: 1;
+}
+
+ul {
+  padding: 0;
+}
+
+li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #8886;
+}
+
+li span {
+  flex: 1;
+}
+
+[role='alert'] {
+  color: #d33;
+}
