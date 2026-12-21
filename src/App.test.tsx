@@ -18,7 +18,6 @@ const server = setupServer(
     const params = new URL(request.url).searchParams;
 
     if (params.get('name') === 'nobody') {
-
       return new HttpResponse(null, { status: 404 });
     }
 
@@ -84,7 +83,6 @@ describe('app test', () => {
     await userEvent.click(await screen.findByRole('link', { name: 'Close' }));
 
     await vi.waitFor(() => {
-
       expect(screen.queryByText('Male')).not.toBeInTheDocument();
     });
 
@@ -108,7 +106,7 @@ describe('character API', () => {
     );
 
     await expect(getCharacterPage(1, '')).rejects.toThrow('500');
-    
+
     await expect(getCharacter('1')).rejects.toThrow('500');
   });
 });
