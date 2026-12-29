@@ -1,0 +1,45 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  display: flex;
+  justify-content: right;
+  align-items: center;
+
+  border-bottom: 1px solid #dddddd;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.light {
+  background-color: white;
+  color: #222222;
+  border-color: #dddddd;
+}
+
+.dark {
+  background-color: #222222;
+  color: white;
+}
+
+.actions > button {
+  margin: var(--m-size) var(--l-size) var(--m-size) 0;
+  padding: var(--xs-size);
+
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  font-size: var(--s-size);
+  font-family: var(--font-inter);
+
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+.actions > button:hover {
+  color: var(--cyan-green);
+}

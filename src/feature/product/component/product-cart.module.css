@@ -1,0 +1,170 @@
+.cartButton {
+  margin: var(--m-size) var(--l-size) var(--m-size) 0;
+  padding: var(--xs-size);
+
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  font-size: var(--s-size);
+  font-family: var(--font-inter);
+
+  transition: color 0.3s ease;
+}
+
+.cartButton:hover {
+  color: var(--cyan-green);
+}
+
+.overlay {
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.25);
+  border: none;
+  padding: 0;
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
+
+  z-index: 10;
+}
+
+.overlayVisible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.cart {
+  position: fixed;
+  top: 0;
+  right: 0;
+
+  width: 380px;
+  max-width: 85vw;
+  height: 100vh;
+
+  background: #ffffff;
+  border-left: 1px solid #dddddd;
+
+  padding: var(--l-size);
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+
+  transform: translateX(100%);
+  transition: transform 0.35s ease;
+
+  z-index: 11;
+
+  font-family: var(--font-inter);
+  font-size: var(--s-size);
+
+  overflow: hidden;
+}
+
+.open {
+  transform: translateX(0);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-bottom: var(--m-size);
+  border-bottom: 1px solid #dddddd;
+}
+
+.header h2 {
+  font-size: var(--m-size);
+  font-weight: 500;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+
+  font-size: 24px;
+  transition: color 0.3s ease;
+}
+
+.closeButton:hover {
+  color: var(--cyan-green);
+}
+
+.items {
+  flex: 1;
+  min-height: 0;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding-top: var(--m-size);
+  padding-right: var(--xs-size);
+}
+
+.item {
+  padding: var(--m-size) 0;
+  border-bottom: 1px solid #dddddd;
+}
+
+.items::-webkit-scrollbar {
+  width: 5px;
+}
+
+.items::-webkit-scrollbar-thumb {
+  background: #cccccc;
+  border-radius: 10px;
+}
+
+.items::-webkit-scrollbar-thumb:hover {
+  background: var(--cyan-green);
+}
+
+.empty {
+  color: #888888;
+}
+
+.footer {
+  flex-shrink: 0;
+
+  margin-top: var(--m-size);
+  padding-top: var(--m-size);
+
+  border-top: 1px solid #dddddd;
+}
+
+.footer h3 {
+  font-size: var(--m-size);
+  font-weight: 500;
+}
+
+.item h3 {
+  font-size: var(--s-size);
+  font-weight: 500;
+}
+
+.item p {
+  margin: var(--xs-size) 0;
+  color: #777777;
+  font-size: var(--s-size);
+}
+
+.light {
+  background-color: #ffffff;
+  color: #222222;
+  border-color: #dddddd;
+}
+
+.dark {
+  background-color: #222222;
+  color: #ffffff;
+  border-color: #444444;
+}
